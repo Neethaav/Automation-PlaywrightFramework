@@ -1,5 +1,6 @@
 ---
-applyTo: "**/*.ts"
+applyTo: "**/*.ts"git push -u origin main
+
 ---
 
 # Playwright TypeScript project instructions
